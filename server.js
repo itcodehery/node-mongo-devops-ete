@@ -35,7 +35,7 @@ app.get("/", async (req, res) => {
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Pet Care Notes (Node.js + MongoDB)</title>
+  <title>Pet Care Notes = Cats & Dogs (Node.js + MongoDB)</title>
   <style>
     body { font-family: system-ui, sans-serif; max-width: 720px; margin: 32px auto; padding: 0 16px; color: #111; }
     h1 { border-bottom: 2px solid #222; padding-bottom: 6px; }
@@ -45,7 +45,7 @@ app.get("/", async (req, res) => {
   </style>
 </head>
 <body>
-  <h1>Pet Care Notes</h1>
+  <h1>Pet Care Notes = Cats & Dogs</h1>
   <div class="meta">Node.js + Express + MongoDB | Version ${APP_VERSION} | Records: ${notes.length}</div>
   <ul>${items}</ul>
 </body>
